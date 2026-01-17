@@ -1,0 +1,3 @@
+public enum Color {
+    BLACK , WHITE , GREY, BROWN, DARK_BROWN , BLACK_STRIPES ,WHITE_STRIPES
+}
